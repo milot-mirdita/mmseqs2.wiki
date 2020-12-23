@@ -1,7 +1,5 @@
 # Test
 
-Great! Trying tectonic...
+Great! Trying PDF building...
 
 More tests
-
-Test cache
